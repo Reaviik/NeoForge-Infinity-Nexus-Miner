@@ -1,0 +1,20 @@
+// Dependencias copiadas de ../NeoForge-Infinity-Nexus-Miner-26.1.2/build.gradle
+repositories {
+    // Add here additional repositories if required by some of the dependencies below.
+
+    mavenLocal()
+    maven {
+        url = "https://cursemaven.com"
+    }
+
+    flatDir {
+        dir 'libs'
+    }
+}
+dependencies {
+    implementation "curse.maven:guideme-1173950:9022838"
+    implementation "curse.maven:jei-238222:8292136"
+    implementation "curse.maven:jade-324717:8326300"
+    implementation 'com.nexus:infinity_nexus_core:8.0.7-26.1.2'
+    implementation "curse.maven:pipez-443900:8351634"
+}

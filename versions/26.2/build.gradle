@@ -1,0 +1,17 @@
+// Dependencias da versao 26.2 (espelhadas de versions/26.1.2/build.gradle)
+repositories {
+    // Add here additional repositories if required by some of the dependencies below.
+    mavenLocal()
+    maven {
+        url = "https://cursemaven.com"
+    }
+    flatDir {
+        dir 'libs'
+    }
+}
+dependencies {
+    implementation "curse.maven:guideme-1173950:9094891"
+    implementation "curse.maven:jei-238222:9352384"
+    implementation "curse.maven:jade-324717:8755115"
+    implementation 'com.nexus:infinity_nexus_core:9.0.1-26.2'
+}

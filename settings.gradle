@@ -1,11 +1,23 @@
 pluginManagement {
     repositories {
-        mavenLocal()
         gradlePluginPortal()
         maven { url = 'https://maven.neoforged.net/releases' }
     }
 }
 
 plugins {
-    id 'org.gradle.toolchains.foojay-resolver-convention' version '0.8.0'
+    id 'org.gradle.toolchains.foojay-resolver-convention' version '1.0.0'
 }
+
+rootProject.name = 'InfinityNexusMiner'
+
+// Uma subpasta por versão do Minecraft. Para adicionar outra versão,
+// basta criar versions/<mc>/gradle.properties e incluir a linha abaixo.
+include 'versions:1.21'
+include 'versions:1.21.1'
+include 'versions:1.21.5'
+include 'versions:26.1.2'
+include 'versions:26.2'
+include 'versions:26.3'
+include 'versions:26.4'
+include 'versions:26.4.1'

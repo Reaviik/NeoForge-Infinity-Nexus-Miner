@@ -1,0 +1,18 @@
+// Base da versao 26.3 (sem src do mod).
+// Adicione repositories { ... } e dependencies { ... } quando portar o codigo.
+repositories {
+    // Add here additional repositories if required by some of the dependencies below.
+    mavenLocal()
+    maven {
+        url = "https://cursemaven.com"
+    }
+    flatDir {
+        dir 'libs'
+    }
+}
+dependencies {
+    implementation "curse.maven:guideme-1173950:9397723"
+    implementation "curse.maven:jei-238222:9575423"
+    implementation "curse.maven:jade-324717:9042207"
+    implementation 'com.nexus:infinity_nexus_core:10.0.1-26.3'
+}
